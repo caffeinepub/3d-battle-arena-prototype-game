@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up the 3D Canvas with Physics, renders the game scene, HUD, menu, and footer.",
+  "frontend/src/components/GameProvider.tsx": "React context provider managing all game state including health, ammo, score, game status, and providing game control functions with consumeAmmo renamed from useAmmo to avoid hook naming conflicts.",
+  "frontend/src/components/GameScene.tsx": "Orchestrates the 3D scene by rendering lighting, arena, player, and targets when the game is active.",
+  "frontend/src/components/Player.tsx": "Implements first-person player controller with WASD/arrow movement, jumping, mouse look, and shooting mechanics using physics, calling consumeAmmo function properly.",
+  "frontend/src/components/Projectile.tsx": "Renders individual projectiles fired by the player with physics-based movement and collision detection.",
+  "frontend/src/components/Arena.tsx": "Creates the 3D battle arena with floor, walls, and obstacle cover using physics colliders.",
+  "frontend/src/components/Targets.tsx": "Manages spawning and respawning of destructible targets that award points and ammo when hit.",
+  "frontend/src/components/Lighting.tsx": "Configures ambient, directional, point, and hemisphere lights for the 3D scene with shadows.",
+  "frontend/src/components/HUD.tsx": "Displays in-game overlay showing health bar, ammo counter, score, crosshair, and control instructions.",
+  "frontend/src/components/GameMenu.tsx": "Renders start screen, pause menu, and game over screen with instructions and game controls.",
+  "frontend/src/components/LoadingScreen.tsx": "Shows loading progress while 3D assets and scene initialize.",
+  "frontend/src/components/Footer.tsx": "Displays attribution footer with caffeine.ai branding.",
+  "frontend/src/index.css": "Global styles with dark-themed OKLCH color system optimized for a futuristic battle arena aesthetic."
+}
